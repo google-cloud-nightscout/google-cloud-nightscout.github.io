@@ -31,5 +31,7 @@ description: "Setup and guide for running Nightscout on Google Cloud"
 #### [Troubleshooting](./docs/GCNS/Troubleshooting.md)
 <br/>  
   
+**<span style="color:red">Please upgrade to Ubuntu 24 if you haven't already. If you aren't sure whether you've done this, check your Nightscout version—if it is 15.0.2 or older, you still need to upgrade.</span>**  
 #### [Upgrade from Ubuntu 20 to Ubuntu 24](./docs/GCNS/UpgradeToUbuntu24.md)
-  
+
+**<span style="color:orange">Stable release</span>**  
